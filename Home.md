@@ -1,8 +1,8 @@
-# Ground Rule 바로가기
+# 🥙 Ground Rule 바로가기
 
 [클릭](https://github.com/codesquad-member-2020/sidedish-05/wiki/Ground-Rule)
 
-# 스크럼 바로가기
+# 🍤 스크럼 바로가기
 
 ## 1주차
 
@@ -16,3 +16,4 @@
 - [27일(월)]()
 - [28일(화)]()
 - [29일(수)]()
+ 🥙
