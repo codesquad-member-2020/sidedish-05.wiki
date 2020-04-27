@@ -20,7 +20,7 @@
 ```json
 {
     "statusCode": 200,
-    "message" : "Success",
+	"message" : "Success",
     "data": [
         {
             "category_id": 1,
@@ -80,7 +80,7 @@
 ```json
 {
     "statusCode": 200,
-    "message": "Success",
+	"message": "Success",
     "data": 
     {
         "category_id": 1,
@@ -130,7 +130,7 @@
 ```json
 {
     "statusCode": 200,
-    "message" : "Success",
+	"message" : "Success",
     "data": {
         "sidedish_id": "H9881",
         "title": "제목",
