@@ -1,3 +1,7 @@
+> 변동 사항
+* **category 정보(id, name, description)가 "data" 안에 있고 sidedish에 관한 데이터는 "data" 안의 "sidedish" []에 있음**
+* **n_price, s_price, badge 중 값이 없는 항목은 데이터를 받지 않음**
+
 # API URL 목록
 * IPv4: 13.209.106.36
 * base url: /banchan
@@ -20,7 +24,7 @@
 ```json
 {
     "statusCode": 200,
-	"message" : "Success",
+    "message" : "Success",
     "data":
     {
         "category_id": 1,
@@ -79,28 +83,29 @@
 ```json
 {
     "statusCode": 200,
-	"message": "Success",
+    "message": "Success",
     "data": 
     {
         "category_id": 1,
         "category_name": "든든한 반찬",
         "category_description": "언제 먹어도 든든한 반찬",
-        "sidedish":         
-        {
-            "sidedish_id": "HBDEF",
-            "title": "[미노리키친] 규동 250g",
-            "description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
-            "main_image": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
-            "alt": "[미노리키친] 규동 250g",
-            "delivery_type": [
-                "새벽배송", "전국택배"
-            ],
-            "n_price": "6,500원",
-            "s_price": "7,000원",
-            "badge": [
-                "이벤트특가"
-            ]
-        }
+        "sidedish": [
+            {        
+                "sidedish_id": "HBDEF",
+                "title": "[미노리키친] 규동 250g",
+                "description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
+                "main_image": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
+                "alt": "[미노리키친] 규동 250g",
+                "delivery_type": [
+                    "새벽배송", "전국택배"
+                ],
+                "n_price": "6,500원",
+                "s_price": "7,000원",
+                "badge": [
+                    "이벤트특가"
+                ]
+            } 
+        ]
     }
 }
 ```
