@@ -94,14 +94,11 @@
 
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6c49d7b3-5947-4731-bd0e-de809ab7177b/Screenshot_from_2020-04-27_00-15-17.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200427%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200427T034015Z&X-Amz-Expires=86400&X-Amz-Signature=e8a95126484cf2cb2b6974999f393aa853a83630963c74d2ec6a7bc4841488ec&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_from_2020-04-27_00-15-17.png%22)
 
-    - 응답할 때 헤더에 Location 값을 주면 해당 주소로 redirect
-
-    - RS가 저 주소로 리다이렉트 하도록 RO의 웹 브라우저에게 명령
-
+- 응답할 때 헤더에 Location 값을 주면 해당 주소로 redirect
+- RS가 저 주소로 리다이렉트 하도록 RO의 웹 브라우저에게 명령
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e810509e-06f5-434e-a170-581c5b51de70/Screenshot_from_2020-04-27_00-18-07.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200427%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200427T034051Z&X-Amz-Expires=86400&X-Amz-Signature=efe4593e8619ab201a2efe2f39a83266a75fd2cbfc6fb0893b6415e2d867f053&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_from_2020-04-27_00-18-07.png%22)
 
-    - redirect하면서 Client는 authorization code를 얻게 됨
-
+- redirect하면서 Client는 authorization code를 얻게 됨
     ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/527a7bf6-c231-4dbf-8b38-b3907cb84e87/Screenshot_from_2020-04-27_00-19-43.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/527a7bf6-c231-4dbf-8b38-b3907cb84e87/Screenshot_from_2020-04-27_00-19-43.png)
 
     - Client는 authorization code와 client id, secret 값을 RS에 전송
@@ -111,7 +108,7 @@
 - 인증 완료 후 RS, Client는 authorization code 지우기
 - RS는 accessToken → Client에게 발급
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8d0b3ecb-a3e5-488a-81ef-c916c4a6f9da/Screenshot_from_2020-04-27_06-42-26.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8d0b3ecb-a3e5-488a-81ef-c916c4a6f9da/Screenshot_from_2020-04-27_06-42-26.png)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8d0b3ecb-a3e5-488a-81ef-c916c4a6f9da/Screenshot_from_2020-04-27_06-42-26.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200427%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200427T053848Z&X-Amz-Expires=86400&X-Amz-Signature=96b663c38b0bde9319253368c6593213ec9e241f775fe26ee7a48a5807b1b7d7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_from_2020-04-27_06-42-26.png%22)
 
 - Client가 accesToken을 보고 접근하려 할 때
 - RS는
@@ -130,6 +127,6 @@
 
 oauth 2.0 rfc
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/580e7693-fb17-4798-8a2c-e8ea8ab72e88/Screenshot_from_2020-04-27_09-58-30.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/580e7693-fb17-4798-8a2c-e8ea8ab72e88/Screenshot_from_2020-04-27_09-58-30.png)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/580e7693-fb17-4798-8a2c-e8ea8ab72e88/Screenshot_from_2020-04-27_09-58-30.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200427%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200427T053908Z&X-Amz-Expires=86400&X-Amz-Signature=c461cb11ada9733358a0dc31352193d86c8795833eceea579352740d3742cae0&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_from_2020-04-27_09-58-30.png%22)
 
 - refresh token도 계속 갱신되거나 access token만 계속 갱신되는 경우 둘 다 존재
