@@ -1,6 +1,11 @@
 > 변동 사항
 * **category 정보(id, name, description)가 "data" 안에 있고 sidedish에 관한 데이터는 "data" 안의 "sidedish" []에 있음**
 * **n_price, s_price, badge 중 값이 없는 항목은 데이터를 받지 않음**
+* **로그인 버튼 URL 추가**
+
+# 로그인 버튼 URL
+* https://github.com/login/oauth/authorize?client_id=1b7982028f6ef8e3a91a&scope=user%20public_repo
+* 메인 화면으로 
 
 # API URL 목록
 * IPv4: 13.209.106.36
