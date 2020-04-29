@@ -13,7 +13,6 @@
 
 ## 2주차
 
-- [27일(월)]()
-- [28일(화)]()
-- [29일(수)]()
+- [27일(월)](https://github.com/codesquad-member-2020/sidedish-05/wiki/%5BTeam%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D#4%EC%9B%94-27%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC)
+- [29일(수)](https://github.com/codesquad-member-2020/sidedish-05/wiki/%5BTeam%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D#4%EC%9B%94-29%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC)
  🥙
