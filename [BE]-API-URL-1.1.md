@@ -5,7 +5,8 @@
 
 # 로그인 버튼 URL
 * https://github.com/login/oauth/authorize?client_id=1b7982028f6ef8e3a91a&scope=user%20public_repo
-* 메인 화면으로 
+* github 로그인 상태면 메인 화면으로 redirect
+* github 로그아웃 상태면 github 로그인 화면으로 이동
 
 # API URL 목록
 * IPv4: 13.209.106.36
